@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Silent Owl - Stories for Everyone</title>
+    <!-- Link to your CSS file for styling -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <h1 class="site-title">Silent Owl</h1>
+            <div class="nav-controls">
+                <!-- Login/Logout Buttons -->
+                <button id="loginButton">Login</button>
+                <button id="logoutButton" style="display: none;">Logout</button>
+
+                <!-- Language Toggle Buttons -->
+                <div class="language-toggle">
+                    <button id="langEnButton" class="active">English</button>
+                    <button id="langSiButton">සිංහල</button>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <h2>Latest Stories</h2>
+        <!-- Placeholder for the list of stories. JavaScript will populate this. -->
+        <div id="storyList" class="story-list-placeholder">
+            <p>Stories will load here soon...</p>
+            <p>Once JavaScript is connected to Firebase, story data will be dynamically rendered into this section.</p>
+
+            <!-- Example of how a story card might look (hidden by default in CSS/JS) -->
+            <div class="story-card" style="display: none;">
+                <h3>Example Story Title (English)</h3>
+                <p class="story-preview">This is a short preview of the story content, designed to entice readers to click and read more...</p>
+                <span class="story-language-tag">Language: English</span>
+                <button class="read-story-button" data-story-id="exampleId1">Read Story</button>
+            </div>
+
+            <div class="story-card" style="display: none;">
+                <h3>උදාහරණ කතන්දර මාතෘකාව (සිංහල)</h3>
+                <p class="story-preview">මෙය කතාවේ කෙටි පෙරදසුනකි, එය කියවන්නන් ආකර්ෂණය කර ගැනීමට නිර්මාණය කර ඇත...</p>
+                <span class="story-language-tag">භාෂාව: සිංහල</span>
+                <button class="read-story-button" data-story-id="exampleId2">Read Story</button>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Silent Owl. All rights reserved.</p>
+    </footer>
+
+    <!--
+        No Firebase code or JavaScript logic is included directly in this HTML file,
+        as per the requirements. Your app.js file will handle all dynamic behavior.
+    -->
+    <!-- <script src="app.js" type="module"></script> -->
+	<script type="module" src="app.js"></script>
+
+</body>
+</html>

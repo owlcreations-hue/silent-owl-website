@@ -1,0 +1,261 @@
+/* Basic CSS Reset */
+*, *::before, *::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/* Base Body and Typography */
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen-Sans, Ubuntu, Cantarell, "Helvetica Neue", sans-serif;
+    background-color: #FFFFFF; /* White background */
+    color: #333333; /* Dark gray for excellent readability */
+    line-height: 1.6; /* Ample line spacing for easy reading of long texts */
+    font-size: 16px; /* Base font size */
+    -webkit-font-smoothing: antialiased; /* Smoother font rendering for webkit browsers */
+    -moz-osx-font-smoothing: grayscale; /* Smoother font rendering for Firefox */
+}
+
+/* Global container for content to limit width and center it */
+.site-container {
+    max-width: 960px; /* Optimal reading width */
+    margin: 0 auto; /* Center the container */
+    padding: 0 20px; /* Horizontal padding for smaller screens */
+}
+
+/* Header Styles */
+header {
+    background-color: #F8F8F8; /* Very light gray header background */
+    padding: 15px 0;
+    border-bottom: 1px solid #EEEEEE; /* Subtle line below header */
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap; /* Allow items to wrap on smaller screens */
+    padding: 0 20px; /* Padding inside the nav */
+}
+
+.site-title {
+    font-size: 1.8rem;
+    color: #222222;
+    margin: 0;
+    white-space: nowrap; /* Prevent title from wrapping */
+}
+
+.nav-controls {
+    display: flex;
+    gap: 10px; /* Space between control elements */
+    align-items: center;
+    flex-wrap: wrap; /* Allow buttons to wrap */
+}
+
+/* Button Styles - Clean and Simple */
+button {
+    background-color: #E0E0E0; /* Light gray button background */
+    color: #333333; /* Dark text on buttons */
+    border: 1px solid #CCCCCC; /* Subtle border */
+    padding: 8px 15px;
+    border-radius: 4px; /* Slightly rounded corners */
+    cursor: pointer;
+    font-size: 0.9rem;
+    white-space: nowrap; /* Prevent button text from wrapping */
+}
+
+button:hover {
+    background-color: #D5D5D5; /* Slightly darker on hover */
+    border-color: #BBBBBB;
+}
+
+button:active {
+    background-color: #C0C0C0; /* Even darker when active/clicked */
+}
+
+button:disabled {
+    background-color: #F0F0F0;
+    color: #AAAAAA;
+    border-color: #E0E0E0;
+    cursor: not-allowed;
+}
+
+/* Language Toggle Buttons */
+.language-toggle {
+    display: flex;
+    border: 1px solid #CCCCCC;
+    border-radius: 4px;
+    overflow: hidden; /* Ensures borders blend nicely */
+}
+
+.language-toggle button {
+    border: none; /* Remove individual button borders inside the toggle group */
+    border-radius: 0; /* No individual rounded corners */
+    padding: 8px 12px;
+}
+
+.language-toggle button.active {
+    background-color: #007BFF; /* A distinct color for the active language */
+    color: white;
+    border-color: #007BFF;
+}
+
+/* Main Content Area */
+main {
+    padding: 30px 20px;
+    max-width: 960px; /* Keep content width consistent */
+    margin: 20px auto; /* Spacing above and below, centered */
+    background-color: #FFFFFF; /* Ensure white background for content */
+    border-radius: 8px; /* Softly rounded main content box */
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.05); /* Very subtle shadow for depth */
+}
+
+h2 {
+    color: #222222;
+    font-size: 1.8rem;
+    margin-bottom: 25px; /* Good spacing below section titles */
+    text-align: center;
+}
+
+/* Story List Placeholder/Container */
+.story-list-placeholder {
+    display: flex;
+    flex-direction: column;
+    gap: 20px; /* Spacing between story cards */
+    padding: 20px;
+    border: 1px dashed #DDDDDD; /* Dashed border to indicate a placeholder */
+    background-color: #FAFAFA; /* Slightly off-white for placeholder background */
+    border-radius: 6px;
+    text-align: center;
+    color: #888888;
+    min-height: 150px;
+    justify-content: center;
+    align-items: center;
+    font-style: italic;
+}
+
+.story-list-placeholder p {
+    margin-bottom: 10px;
+}
+
+/* Individual Story Card Styling */
+.story-card {
+    background-color: #FFFFFF;
+    border: 1px solid #EEEEEE;
+    border-radius: 6px;
+    padding: 20px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.03); /* Light shadow for cards */
+    display: flex;
+    flex-direction: column; /* Stack elements vertically */
+    gap: 10px; /* Spacing between elements within a card */
+}
+
+.story-card h3 {
+    font-size: 1.4rem;
+    color: #222222;
+    margin-bottom: 5px;
+}
+
+.story-card .story-preview {
+    font-size: 1rem;
+    color: #555555;
+    margin-bottom: 10px;
+}
+
+.story-card .story-language-tag {
+    font-size: 0.85rem;
+    color: #777777;
+    background-color: #F0F0F0;
+    padding: 4px 8px;
+    border-radius: 3px;
+    align-self: flex-start; /* Align tag to the left */
+}
+
+.story-card .read-story-button {
+    align-self: flex-start; /* Align button to the left */
+    margin-top: 10px;
+}
+
+/* Footer Styles */
+footer {
+    text-align: center;
+    padding: 25px 20px;
+    margin-top: 40px;
+    background-color: #F8F8F8;
+    color: #666666;
+    font-size: 0.9rem;
+    border-top: 1px solid #EEEEEE;
+}
+
+/* Mobile Responsiveness */
+@media (max-width: 768px) {
+    body {
+        font-size: 15px; /* Slightly smaller base font on mobile */
+    }
+
+    .site-container, main {
+        padding: 0 15px; /* Adjust padding for smaller screens */
+    }
+
+    nav {
+        flex-direction: column; /* Stack nav items vertically */
+        align-items: flex-start; /* Align to the left for better stacking */
+        gap: 15px;
+        padding: 15px; /* Adjust nav padding */
+    }
+
+    .site-title {
+        font-size: 1.6rem;
+        width: 100%; /* Title takes full width */
+        text-align: center;
+        margin-bottom: 10px;
+    }
+
+    .nav-controls {
+        width: 100%; /* Controls take full width */
+        justify-content: center; /* Center buttons horizontally */
+        gap: 8px; /* Reduce gap on mobile */
+    }
+
+    .language-toggle {
+        margin-top: 0;
+    }
+
+    main {
+        padding: 20px 15px;
+        margin: 15px auto;
+    }
+
+    h2 {
+        font-size: 1.6rem;
+        margin-bottom: 20px;
+    }
+
+    .story-card {
+        padding: 15px;
+    }
+
+    .story-card h3 {
+        font-size: 1.2rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .nav-controls {
+        flex-direction: column; /* Stack login/logout and language toggle */
+        align-items: stretch; /* Stretch buttons to full width */
+    }
+
+    .nav-controls button {
+        width: 100%; /* Full width for individual buttons */
+        margin-bottom: 5px; /* Add some vertical spacing */
+    }
+
+    .language-toggle {
+        width: 100%; /* Make language toggle take full width */
+    }
+
+    .language-toggle button {
+        flex-grow: 1; /* Distribute space evenly among language buttons */
+    }
+}
